@@ -1,0 +1,13 @@
+using System;
+
+
+namespace @CS_NAMESPACE@
+{
+
+	public class @CLASS_NAME@
+	{
+
+	}
+
+}
+
