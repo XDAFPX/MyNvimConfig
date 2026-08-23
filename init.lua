@@ -44,6 +44,10 @@ keymap("n", "<leader>pv", vim.cmd.Ex, { desc = "Open file explorer" })
 keymap("n", "<C-d>", "<C-d>zz", { desc = "Scroll down and center screen" })
 keymap("n", "<C-u>", "<C-u>zz", { desc = "Scroll up and center screen" })
 
+
+keymap("n", "K", "<cmd>bnext<CR>", { desc = "Next buffer" })
+keymap("n", "J", "<cmd>bprevious<CR>", { desc = "Previous buffer" })
+
 -- Clear search highlights easily
 keymap("n", "<leader>nh", ":nohlsearch<CR>", { desc = "Clear search highlights" })
 

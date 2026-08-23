@@ -103,7 +103,7 @@ return {
 
 					-- Essential LSP Keymaps
 					vim.keymap.set("n", "gd", function() vim.lsp.buf.definition() end, opts)       -- Go to Definition
-					vim.keymap.set("n", "K", function() vim.lsp.buf.hover() end, opts)             -- Show Docs
+					vim.keymap.set("n", "gf", function() vim.lsp.buf.hover() end, opts)             -- Show Docs
 					vim.keymap.set("n", "<leader>vws", function() vim.lsp.buf.workspace_symbol() end, opts)
 					vim.keymap.set("n", "<leader>vd", function() vim.diagnostic.open_float() end, opts)  -- Error Popup
 					vim.keymap.set("n", "[d", function() vim.diagnostic.goto_next() end, opts)     -- Next Error
