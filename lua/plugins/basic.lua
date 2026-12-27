@@ -161,4 +161,16 @@ return {
         hl(0, "MultiCursorDisabledSign", { link = "SignColumn"})
     end
 },
+{
+	"ThePrimeagen/vim-be-good",
+},
+{
+  "akhutsishvili/vim-dojo.nvim",
+  cmd = { "VimDojo", "VimDojoStats" },
+  keys = {
+    { "<leader>vd", "<cmd>VimDojo<cr>", desc = "Vim Dojo" },
+    { "<leader>vs", "<cmd>VimDojoStats<cr>", desc = "Vim Dojo Stats" },
+  },
+  opts = {},
+}
 }

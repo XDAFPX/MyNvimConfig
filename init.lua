@@ -53,6 +53,15 @@ keymap("n", "<leader>nh", ":nohlsearch<CR>", { desc = "Clear search highlights" 
 
 
 
+-- ========================================================================== --
+--                                KEYBINDINGS                                 --
+-- ========================================================================== --
+
+vim.api.nvim_create_user_command('LN', 'Leet random difficulty=easy', {})
+vim.api.nvim_create_user_command('LNM', 'Leet random difficulty=medium', {})
+
+
+
 
 -- ========================================================================== --
 --                             PLUGIN MANAGEMENT                              --

@@ -27,7 +27,7 @@ require("lazy").setup({
     -- import your plugins
     { import = "plugins" },
   },
-
+  lockfile = vim.fn.stdpath("state") .. "/lazy-lock.json",
   rocks = {
     hererocks = true,
   },
