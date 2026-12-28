@@ -72,3 +72,8 @@ vim.api.nvim_create_user_command('LNM', 'Leet random difficulty=medium', {})
   -- Configure any other settings here. See the documentation for more details.
   -- colorscheme that will be used when installing plugins.
 require("config.lazy")
+
+local file = vim.fn.expand("~/.local/state/quickshell/user/generated/nvim.lua")
+local function matugen() pcall(dofile, file) end
+matugen()
+vim.api.nvim_create_autocmd("Signal", { pattern = "SIGUSR1", callback = matugen })
