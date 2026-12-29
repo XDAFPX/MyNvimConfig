@@ -90,9 +90,9 @@ return {
 			-- Automatically download pyright if missing
 			-- (roslyn is installed separately below via :MasonInstall roslyn)
 			require("mason-lspconfig").setup({
-				ensure_installed = {
-					"pyright",
-				},
+				-- ensure_installed = {
+				-- 	"pyright",
+				-- },
 			})
 
 			-- Shared modern configuration hook when an LSP activates
